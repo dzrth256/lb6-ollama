@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="626" viewBox="0 0 1000 626" role="img">
+<rect width="1000" height="626" rx="20" fill="white"/>
+<rect x="1" y="1" width="998" height="624" rx="19" fill="none" stroke="#DCE4F0"/>
+<text x="36" y="80" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#18233B" text-anchor="start">Ймовірність відповіді та фактична правильність</text>
+<circle cx="45.000" cy="140.000" r="6" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"></circle>
+<text x="58" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#18233B" text-anchor="start">Правильна відповідь</text>
+<circle cx="269.000" cy="140.000" r="6" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"></circle>
+<text x="282" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#18233B" text-anchor="start">Неправильна відповідь</text>
+<text x="36" y="193" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#18233B" text-anchor="start">Gemma 4 31B</text>
+<text x="950" y="193" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#C74858" text-anchor="end">13 з 98 неправильних при p ≥ 0,9</text>
+<rect x="230" y="205" width="722" height="143" rx="8" fill="#F3F6FD"/>
+<rect x="879.8000000000001" y="205" width="72.2" height="143" rx="5" fill="#E8E5FA"/>
+<line x1="230" y1="205" x2="230" y2="348" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="374.4" y1="205" x2="374.4" y2="348" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.8" y1="205" x2="518.8" y2="348" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="663.2" y1="205" x2="663.2" y2="348" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="807.6" y1="205" x2="807.6" y2="348" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="879.8000000000001" y1="205" x2="879.8000000000001" y2="348" stroke="#A69BE7" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="952" y1="205" x2="952" y2="348" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<text x="39" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#526079" text-anchor="start">Правильні · 92</text>
+<circle cx="542.704" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Запоріжжя: Запорізька область. | p=0.433108</title></circle>
+<circle cx="657.812" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вінниця: Вінницька область. | p=0.592538</title></circle>
+<circle cx="716.538" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Херсон: У Херсонській області. | p=0.673875</title></circle>
+<circle cx="805.575" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Полтава: Полтавська область. | p=0.797196</title></circle>
+<circle cx="819.541" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Івано-Франківськ: Івано-Франківська область. | p=0.816539</title></circle>
+<circle cx="857.597" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Чернігів: Чернігівська область. | p=0.869248</title></circle>
+<circle cx="875.179" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бобровиця: Чернігівська область. | p=0.893600</title></circle>
+<circle cx="887.002" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ковель: Волинська область. | p=0.909975</title></circle>
+<circle cx="888.131" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Суми: Сумська область. | p=0.911538</title></circle>
+<circle cx="902.945" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Хмельницький: Хмельницька область. | p=0.932057</title></circle>
+<circle cx="905.344" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Конотоп: Сумська область. | p=0.935380</title></circle>
+<circle cx="908.089" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Черкаси: Черкаська область. | p=0.939181</title></circle>
+<circle cx="915.822" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Макіївка: Донецька область. | p=0.949892</title></circle>
+<circle cx="920.564" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Донецьк: Донецька область. | p=0.956459</title></circle>
+<circle cx="920.752" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Слов&#x27;янськ: Донецька область. | p=0.956720</title></circle>
+<circle cx="921.072" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Житомир: Житомирська область. | p=0.957164</title></circle>
+<circle cx="924.244" cy="258.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Білозерське: Донецька область. | p=0.961557</title></circle>
+<circle cx="924.340" cy="237.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Городенка: Івано-Франківська область. | p=0.961690</title></circle>
+<circle cx="929.113" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Горлівка: Донецька область. | p=0.968301</title></circle>
+<circle cx="930.070" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Краматорськ: Донецька область. | p=0.969625</title></circle>
+<circle cx="934.909" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Єнакієве: Донецька область. | p=0.976329</title></circle>
+<circle cx="936.303" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Рівне: Рівненська область. | p=0.978259</title></circle>
+<circle cx="936.341" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бершадь: Вінницька область. | p=0.978312</title></circle>
+<circle cx="936.370" cy="258.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Маріуполь: Донецька область. | p=0.978352</title></circle>
+<circle cx="936.662" cy="237.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Рогатин: Івано-Франківська область. | p=0.978757</title></circle>
+<circle cx="936.813" cy="263.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Немирів: Вінницька область. | p=0.978966</title></circle>
+<circle cx="936.993" cy="232.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Жмеринка: Вінницька область. | p=0.979214</title></circle>
+<circle cx="937.982" cy="269.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Харків: Харківська область. | p=0.980584</title></circle>
+<circle cx="938.277" cy="226.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кам&#x27;янець-Подільський: Хмельницька область. | p=0.980993</title></circle>
+<circle cx="939.408" cy="274.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кальміуське: Донецька область. | p=0.982559</title></circle>
+<circle cx="942.373" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бахмут: Донецька область. | p=0.986666</title></circle>
+<circle cx="942.522" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сквира: Київська область. | p=0.986873</title></circle>
+<circle cx="942.734" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Торецьк: Донецька область. | p=0.987166</title></circle>
+<circle cx="942.792" cy="258.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Волочиськ: Хмельницька область. | p=0.987247</title></circle>
+<circle cx="943.256" cy="237.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бердичів: Житомирська область. | p=0.987889</title></circle>
+<circle cx="943.961" cy="263.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Олександрія: Кіровоградська область. | p=0.988865</title></circle>
+<circle cx="944.648" cy="232.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Баранівка: Житомирська область. | p=0.989817</title></circle>
+<circle cx="945.429" cy="269.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Новий Буг: Миколаївська область. | p=0.990898</title></circle>
+<circle cx="945.690" cy="226.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Волноваха: Донецька область. | p=0.991260</title></circle>
+<circle cx="945.974" cy="274.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Андрушівка: Житомирська область. | p=0.991654</title></circle>
+<circle cx="946.052" cy="221.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Родинське: Донецька область. | p=0.991761</title></circle>
+<circle cx="946.772" cy="279.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Снятин: Івано-Франківська область. | p=0.992758</title></circle>
+<circle cx="947.273" cy="216.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Верхньодніпровськ: Дніпропетровська область. | p=0.993453</title></circle>
+<circle cx="947.492" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Тернопіль: Тернопільська область. | p=0.993757</title></circle>
+<circle cx="947.555" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бердянськ: Запорізька область. | p=0.993843</title></circle>
+<circle cx="948.815" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Шостка: Сумська область. | p=0.995589</title></circle>
+<circle cx="948.893" cy="258.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Мелітополь: Запорізька область. | p=0.995696</title></circle>
+<circle cx="948.909" cy="237.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ічня: Чернігівська область. | p=0.995719</title></circle>
+<circle cx="948.941" cy="263.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Глухів: Сумська область. | p=0.995763</title></circle>
+<circle cx="949.160" cy="232.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Токмак: Запорізька область. | p=0.996067</title></circle>
+<circle cx="949.359" cy="269.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Луцьк: Волинська область. | p=0.996342</title></circle>
+<circle cx="949.525" cy="226.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Чернівці: Чернівецька область. | p=0.996572</title></circle>
+<circle cx="949.656" cy="274.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кам&#x27;янське: Дніпропетровська область. | p=0.996753</title></circle>
+<circle cx="949.679" cy="221.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кривий Ріг: Дніпропетровська область. | p=0.996785</title></circle>
+<circle cx="950.019" cy="279.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Одеса: Одеська область. | p=0.997256</title></circle>
+<circle cx="950.080" cy="216.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Балта: Одеська область. | p=0.997340</title></circle>
+<circle cx="950.143" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Новоселиця: Чернівецька область. | p=0.997429</title></circle>
+<circle cx="950.191" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ужгород: Закарпатська область. | p=0.997495</title></circle>
+<circle cx="950.196" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вознесенськ: Миколаївська область. | p=0.997502</title></circle>
+<circle cx="950.326" cy="258.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Луганськ: Луганська область. | p=0.997681</title></circle>
+<circle cx="950.341" cy="237.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Павлоград: Дніпропетровська область. | p=0.997702</title></circle>
+<circle cx="950.488" cy="263.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Знам&#x27;янка: Кіровоградська область. | p=0.997905</title></circle>
+<circle cx="950.734" cy="232.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Нікополь: Дніпропетровська область. | p=0.998246</title></circle>
+<circle cx="950.830" cy="269.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Валки: Харківська область. | p=0.998379</title></circle>
+<circle cx="950.910" cy="226.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Біла Церква: Київська область. | p=0.998490</title></circle>
+<circle cx="950.947" cy="274.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бровари: Київська область. | p=0.998541</title></circle>
+<circle cx="950.957" cy="221.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Переяслав: Київська область. | p=0.998556</title></circle>
+<circle cx="951.020" cy="279.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Збараж: Тернопільська область. | p=0.998643</title></circle>
+<circle cx="951.125" cy="216.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Виноградів: Закарпатська область. | p=0.998788</title></circle>
+<circle cx="951.128" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Іршава: Закарпатська область. | p=0.998793</title></circle>
+<circle cx="951.133" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Алчевськ: Луганська область. | p=0.998799</title></circle>
+<circle cx="951.230" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Мукачево: Закарпатська область. | p=0.998934</title></circle>
+<circle cx="951.242" cy="258.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ізмаїл: Одеська область. | p=0.998950</title></circle>
+<circle cx="951.375" cy="237.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кадіївка: Луганська область. | p=0.999135</title></circle>
+<circle cx="951.378" cy="263.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Пирятин: Полтавська область. | p=0.999138</title></circle>
+<circle cx="951.445" cy="232.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Хрустальний: Луганська область. | p=0.999232</title></circle>
+<circle cx="951.454" cy="269.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кременчук: Полтавська область. | p=0.999244</title></circle>
+<circle cx="951.469" cy="226.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кілія: Одеська область. | p=0.999265</title></circle>
+<circle cx="951.470" cy="274.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кодима: Одеська область. | p=0.999266</title></circle>
+<circle cx="951.483" cy="221.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Брянка: Луганська область. | p=0.999284</title></circle>
+<circle cx="951.547" cy="279.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Рені: Одеська область. | p=0.999372</title></circle>
+<circle cx="951.571" cy="216.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Дрогобич: Львівська область. | p=0.999406</title></circle>
+<circle cx="951.593" cy="248.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Лисичанськ: Луганська область. | p=0.999436</title></circle>
+<circle cx="951.682" cy="253.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Зміїв: Харківська область. | p=0.999560</title></circle>
+<circle cx="951.693" cy="242.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сколе: Львівська область. | p=0.999574</title></circle>
+<circle cx="951.703" cy="258.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Канів: Черкаська область. | p=0.999589</title></circle>
+<circle cx="951.703" cy="237.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Львів: Львівська область. | p=0.999589</title></circle>
+<circle cx="951.736" cy="263.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Моршин: Львівська область. | p=0.999634</title></circle>
+<circle cx="951.786" cy="232.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Умань: Черкаська область. | p=0.999704</title></circle>
+<circle cx="951.788" cy="269.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Пустомити: Львівська область. | p=0.999706</title></circle>
+<circle cx="951.836" cy="226.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Винники: Львівська область. | p=0.999773</title></circle>
+<circle cx="951.875" cy="274.500" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Корсунь-Шевченківський: Черкаська область. | p=0.999827</title></circle>
+<text x="39" y="322" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#526079" text-anchor="start">Неправильні · 32</text>
+<circle cx="274.622" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Случів: Слуцька область (неіснує), | p=0.061804</title></circle>
+<circle cx="357.951" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вепринка: Полтавська область. | p=0.177218</title></circle>
+<circle cx="373.571" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Іквин: Сумська область. | p=0.198852</title></circle>
+<circle cx="447.717" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Скловарськ: Сумська область. | p=0.301547</title></circle>
+<circle cx="481.899" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Синюхів: Одеська область. | p=0.348891</title></circle>
+<circle cx="507.231" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Дігтярівськ: Київська область. | p=0.383977</title></circle>
+<circle cx="510.616" cy="322.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Інгулин: Полтавська область. | p=0.388665</title></circle>
+<circle cx="596.500" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Піщаногірськ: Херсонська область. | p=0.507618</title></circle>
+<circle cx="605.208" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Суходільськ: Могилівська область. | p=0.519678</title></circle>
+<circle cx="624.184" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сукнів: Тернопільська область. | p=0.545961</title></circle>
+<circle cx="624.526" cy="322.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Росавин: Дніпропетровська область. | p=0.546435</title></circle>
+<circle cx="629.454" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вербинець: Польща (Люблінське) | p=0.553261</title></circle>
+<circle cx="676.957" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Порогове: Полтавська область. | p=0.619054</title></circle>
+<circle cx="677.700" cy="322.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Удайськ: Харківська область. | p=0.620083</title></circle>
+<circle cx="684.801" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Боково-Хрустальне: Владимирська область. | p=0.629918</title></circle>
+<circle cx="696.002" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Руднівськ: Житомирська область. | p=0.645433</title></circle>
+<circle cx="704.604" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Тальне: Київська область. | p=0.657347</title></circle>
+<circle cx="742.597" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Новий Розділ: Донецька область. | p=0.709969</title></circle>
+<circle cx="847.832" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Стугнянськ: Київська область. | p=0.855723</title></circle>
+<circle cx="923.221" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кам&#x27;янобрідськ: Кіровоградська область. | p=0.960141</title></circle>
+<circle cx="941.999" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Збручів: Тернопільська область. | p=0.986149</title></circle>
+<circle cx="942.021" cy="322.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Латорицьк: Донецька область. | p=0.986179</title></circle>
+<circle cx="945.607" cy="311.700" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Міусинськ: Донецька область. | p=0.991145</title></circle>
+<circle cx="946.605" cy="327.600" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Коритневе: Житомирська область. | p=0.992528</title></circle>
+<circle cx="948.521" cy="317.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Теремів: Київська область. | p=0.995182</title></circle>
+<circle cx="950.398" cy="322.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ужпіль: Закарпатська область. | p=0.997781</title></circle>
+<circle cx="950.488" cy="306.400" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Тетерівськ: Житомирська область. | p=0.997906</title></circle>
+<circle cx="951.174" cy="311.700" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Яготин: Полтавська область. | p=0.998856</title></circle>
+<circle cx="951.216" cy="332.900" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ворсклів: Полтавська область. | p=0.998914</title></circle>
+<circle cx="951.764" cy="327.600" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бортників: Київська область. | p=0.999674</title></circle>
+<circle cx="951.888" cy="301.100" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сновськ: Сумська область. | p=0.999845</title></circle>
+<circle cx="951.940" cy="338.200" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сеймів: Сумська область. | p=0.999916</title></circle>
+<line x1="230" y1="282" x2="952" y2="282" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="36" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#18233B" text-anchor="start">Qwen 3.5 27B</text>
+<text x="950" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#128477" text-anchor="end">0 з 42 неправильних при p ≥ 0,9</text>
+<rect x="230" y="398" width="722" height="143" rx="8" fill="#F3F6FD"/>
+<rect x="879.8000000000001" y="398" width="72.2" height="143" rx="5" fill="#E8E5FA"/>
+<line x1="230" y1="398" x2="230" y2="541" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="374.4" y1="398" x2="374.4" y2="541" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="518.8" y1="398" x2="518.8" y2="541" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="663.2" y1="398" x2="663.2" y2="541" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="807.6" y1="398" x2="807.6" y2="541" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<line x1="879.8000000000001" y1="398" x2="879.8000000000001" y2="541" stroke="#A69BE7" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="952" y1="398" x2="952" y2="541" stroke="#DCE4F0" stroke-width="1" stroke-linecap="round"/>
+<text x="39" y="446" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#526079" text-anchor="start">Правильні · 93</text>
+<circle cx="395.862" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Родинське: Донецька область | p=0.229726</title></circle>
+<circle cx="486.369" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Торецьк: Донеччина | p=0.355082</title></circle>
+<circle cx="506.925" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Краматорськ: Донеччина | p=0.383552</title></circle>
+<circle cx="540.748" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бахмут: Донеччина | p=0.430399</title></circle>
+<circle cx="541.923" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Слов&#x27;янськ: Донецька область | p=0.432027</title></circle>
+<circle cx="553.535" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Маріуполь: Донецька область | p=0.448110</title></circle>
+<circle cx="557.090" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Волноваха: Донецька область | p=0.453034</title></circle>
+<circle cx="561.685" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Горлівка: Донецька область | p=0.459398</title></circle>
+<circle cx="574.270" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Макіївка: Донецька область | p=0.476828</title></circle>
+<circle cx="581.862" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Єнакієве: Донецька область | p=0.487344</title></circle>
+<circle cx="604.901" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Новоселиця: Чернівецька область | p=0.519254</title></circle>
+<circle cx="617.114" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кальміуське: Донецька область | p=0.536169</title></circle>
+<circle cx="656.088" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сновськ: Чернігівська область | p=0.590150</title></circle>
+<circle cx="700.817" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кам&#x27;янське: Дніпропетровська область | p=0.652101</title></circle>
+<circle cx="704.474" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Алчевськ: Луганська область | p=0.657167</title></circle>
+<circle cx="706.384" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ічня: Чернігівська область | p=0.659811</title></circle>
+<circle cx="733.540" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кривий Ріг: Дніпропетровська область | p=0.697423</title></circle>
+<circle cx="741.669" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ковель: Волинська область | p=0.708682</title></circle>
+<circle cx="742.540" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бершадь: Вінницька область | p=0.709889</title></circle>
+<circle cx="746.102" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Івано-Франківськ: Івано-Франківська область | p=0.714822</title></circle>
+<circle cx="756.044" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кадіївка: Луганська область | p=0.728593</title></circle>
+<circle cx="759.819" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Запоріжжя: Запорізька область | p=0.733822</title></circle>
+<circle cx="776.873" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Тальне: Черкаська область | p=0.757441</title></circle>
+<circle cx="779.948" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Луцьк: Волинська область | p=0.761701</title></circle>
+<circle cx="787.118" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Рівне: Рівненська область | p=0.771631</title></circle>
+<circle cx="790.084" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бердянськ: Запорізька область | p=0.775740</title></circle>
+<circle cx="792.865" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Мелітополь: Запорізька область | p=0.779591</title></circle>
+<circle cx="792.883" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Донецьк: Донецька область | p=0.779616</title></circle>
+<circle cx="807.873" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Валки: Харківська область | p=0.800378</title></circle>
+<circle cx="808.945" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Павлоград: Дніпропетровська область | p=0.801863</title></circle>
+<circle cx="809.534" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Умань: Черкаська область | p=0.802679</title></circle>
+<circle cx="813.181" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Рогатин: Івано-Франківська область | p=0.807729</title></circle>
+<circle cx="822.568" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Снятин: Івано-Франківська область | p=0.820731</title></circle>
+<circle cx="823.485" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Чернівці: Чернівецька область | p=0.822001</title></circle>
+<circle cx="826.982" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Новий Розділ: Львівська область | p=0.826845</title></circle>
+<circle cx="830.067" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Нікополь: Дніпропетровська область | p=0.831117</title></circle>
+<circle cx="838.785" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Брянка: Луганська область | p=0.843193</title></circle>
+<circle cx="838.931" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Корсунь-Шевченківський: Черкаська область | p=0.843395</title></circle>
+<circle cx="840.874" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Верхньодніпровськ: Дніпропетровська область | p=0.846085</title></circle>
+<circle cx="841.060" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вінниця: Вінницька область | p=0.846344</title></circle>
+<circle cx="849.205" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вознесенськ: Миколаївська область | p=0.857625</title></circle>
+<circle cx="852.430" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Токмак: Запорізька область | p=0.862091</title></circle>
+<circle cx="852.612" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Полтава: Полтавська область | p=0.862343</title></circle>
+<circle cx="859.634" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Луганськ: Луганська область | p=0.872069</title></circle>
+<circle cx="860.791" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Одеса: Одеська область | p=0.873671</title></circle>
+<circle cx="862.196" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Лисичанськ: Луганська область | p=0.875618</title></circle>
+<circle cx="862.219" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ізмаїл: Одеська область | p=0.875650</title></circle>
+<circle cx="867.305" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Канів: Черкаська область | p=0.882694</title></circle>
+<circle cx="868.766" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бобровиця: Чернігівська область | p=0.884717</title></circle>
+<circle cx="872.210" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Іршава: Закарпатська область | p=0.889488</title></circle>
+<circle cx="873.298" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кодима: Одеська область | p=0.890995</title></circle>
+<circle cx="880.821" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Олександрія: Кіровоградська область | p=0.901414</title></circle>
+<circle cx="882.376" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Чернігів: Чернігівська область | p=0.903569</title></circle>
+<circle cx="883.198" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кілія: Одеська область | p=0.904706</title></circle>
+<circle cx="884.129" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Черкаси: Черкаська область | p=0.905996</title></circle>
+<circle cx="887.446" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Хмельницький: Хмельницька область | p=0.910590</title></circle>
+<circle cx="888.076" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Новий Буг: Миколаївська область | p=0.911463</title></circle>
+<circle cx="890.057" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ужгород: Закарпатська область | p=0.914207</title></circle>
+<circle cx="890.101" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Суходільськ: Луганська область | p=0.914267</title></circle>
+<circle cx="890.277" cy="430.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Немирів: Вінницька область | p=0.914511</title></circle>
+<circle cx="890.316" cy="456.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Тернопіль: Тернопільська область | p=0.914565</title></circle>
+<circle cx="891.090" cy="425.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Знам&#x27;янка: Кіровоградська область | p=0.915637</title></circle>
+<circle cx="892.015" cy="462.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Моршин: Львівська область | p=0.916918</title></circle>
+<circle cx="892.999" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кременчук: Полтавська область | p=0.918280</title></circle>
+<circle cx="895.578" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кам&#x27;янець-Подільський: Хмельницька область | p=0.921853</title></circle>
+<circle cx="895.868" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Жмеринка: Вінницька область | p=0.922255</title></circle>
+<circle cx="896.246" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Переяслав: Київська область | p=0.922779</title></circle>
+<circle cx="897.778" cy="430.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Пустомити: Львівська область | p=0.924900</title></circle>
+<circle cx="899.464" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Херсон: Херсонська область | p=0.927236</title></circle>
+<circle cx="899.520" cy="456.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Мукачево: Закарпатська область | p=0.927313</title></circle>
+<circle cx="900.187" cy="425.100" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Балта: Одеська область | p=0.928237</title></circle>
+<circle cx="900.412" cy="462.200" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Виноградів: Закарпатська область | p=0.928548</title></circle>
+<circle cx="900.549" cy="419.800" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Збараж: Тернопільська область | p=0.928738</title></circle>
+<circle cx="901.801" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Рені: Одеська область | p=0.930472</title></circle>
+<circle cx="903.752" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Дрогобич: Львівська область | p=0.933175</title></circle>
+<circle cx="905.662" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Винники: Львівська область | p=0.935820</title></circle>
+<circle cx="908.069" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Житомир: Житомирська область | p=0.939153</title></circle>
+<circle cx="908.086" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Біла Церква: Київська область | p=0.939178</title></circle>
+<circle cx="908.662" cy="430.400" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бровари: Київська область | p=0.939975</title></circle>
+<circle cx="909.815" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Яготин: Київська область | p=0.941572</title></circle>
+<circle cx="909.961" cy="456.900" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сквира: Київська область | p=0.941774</title></circle>
+<circle cx="912.778" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Суми: Сумська область | p=0.945676</title></circle>
+<circle cx="915.608" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Пирятин: Полтавська область | p=0.949595</title></circle>
+<circle cx="916.478" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Волочиськ: Хмельницька область | p=0.950800</title></circle>
+<circle cx="922.492" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Львів: Львівська область | p=0.959131</title></circle>
+<circle cx="922.637" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Баранівка: Житомирська область | p=0.959331</title></circle>
+<circle cx="923.256" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Харків: Харківська область | p=0.960188</title></circle>
+<circle cx="925.626" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бердичів: Житомирська область | p=0.963471</title></circle>
+<circle cx="928.413" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Зміїв: Харківська область | p=0.967332</title></circle>
+<circle cx="931.087" cy="446.300" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Андрушівка: Житомирська область | p=0.971035</title></circle>
+<circle cx="932.819" cy="435.700" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Глухів: Сумська область | p=0.973433</title></circle>
+<circle cx="933.144" cy="451.600" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Шостка: Сумська область | p=0.973884</title></circle>
+<circle cx="934.847" cy="441.000" r="2.7" fill="#128477" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Конотоп: Сумська область | p=0.976243</title></circle>
+<text x="39" y="515" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#526079" text-anchor="start">Неправильні · 36</text>
+<circle cx="243.266" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бунге: Вінницька область | p=0.018374</title></circle>
+<circle cx="259.956" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Іквин: Свердловська область | p=0.041491</title></circle>
+<circle cx="288.778" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Руднівськ: Вінницька область | p=0.081410</title></circle>
+<circle cx="289.641" cy="515.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Гутівськ: Вінницька область | p=0.082605</title></circle>
+<circle cx="290.849" cy="504.700" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Удайськ: Дніпропетровська область | p=0.084279</title></circle>
+<circle cx="291.319" cy="520.600" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Стирин: Вітебська область | p=0.084929</title></circle>
+<circle cx="293.902" cy="499.400" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Коритневе: Харківська область | p=0.088508</title></circle>
+<circle cx="301.485" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сукнів: Вінницька область | p=0.099009</title></circle>
+<circle cx="318.841" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вепринка: Вінницька область | p=0.123048</title></circle>
+<circle cx="319.096" cy="515.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Піщаногірськ: Донецька область | p=0.123402</title></circle>
+<circle cx="324.362" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Смолянів: Львівська область | p=0.130695</title></circle>
+<circle cx="326.098" cy="515.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Росавин: Одеська область | p=0.133099</title></circle>
+<circle cx="348.270" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Хрустальний: Донецька область | p=0.163809</title></circle>
+<circle cx="354.591" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Случів: Рівненська область | p=0.172564</title></circle>
+<circle cx="356.698" cy="515.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Синюхів: Вінницька область | p=0.175483</title></circle>
+<circle cx="359.433" cy="504.700" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Скловарськ: Сумська область | p=0.179271</title></circle>
+<circle cx="364.111" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Дігтярівськ: Дніпропетровська область | p=0.185749</title></circle>
+<circle cx="379.094" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Вербинець: Вінницька область | p=0.206501</title></circle>
+<circle cx="392.392" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Тесляків: Сумська область | p=0.224919</title></circle>
+<circle cx="422.546" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Білозерське: Херсонська область | p=0.266685</title></circle>
+<circle cx="434.687" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Теремів: Львівська область | p=0.283500</title></circle>
+<circle cx="466.551" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Бортників: Київська область | p=0.327633</title></circle>
+<circle cx="473.480" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Тетерівськ: Київська область | p=0.337230</title></circle>
+<circle cx="540.183" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сулапіль: Сумська область | p=0.429616</title></circle>
+<circle cx="544.952" cy="515.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Порогове: Харківська область | p=0.436221</title></circle>
+<circle cx="566.520" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Боково-Хрустальне: Донецька область | p=0.466094</title></circle>
+<circle cx="602.118" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Міусинськ: Кемеровська область | p=0.515399</title></circle>
+<circle cx="617.007" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Латорицьк: Закарпатська область | p=0.536021</title></circle>
+<circle cx="624.613" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сколе: Івано-Франківська область | p=0.546555</title></circle>
+<circle cx="654.663" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Городенка: Хмельницька область | p=0.588177</title></circle>
+<circle cx="677.530" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Кам&#x27;янобрідськ: Дніпропетровська область | p=0.619848</title></circle>
+<circle cx="736.403" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Інгулин: Дніпропетровська область | p=0.701389</title></circle>
+<circle cx="736.737" cy="515.300" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Збручів: Хмельницька область | p=0.701852</title></circle>
+<circle cx="827.552" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ворсклів: Полтавська область | p=0.827634</title></circle>
+<circle cx="856.827" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Сеймів: Сумська область | p=0.868181</title></circle>
+<circle cx="864.008" cy="510.000" r="2.7" fill="#C74858" fill-opacity="0.88" stroke="white" stroke-width="0.65"><title>Ужпіль: Закарпатська область | p=0.878128</title></circle>
+<line x1="230" y1="475" x2="952" y2="475" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="230" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#526079" text-anchor="middle">0</text>
+<text x="374.4" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#526079" text-anchor="middle">0,2</text>
+<text x="518.8" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#526079" text-anchor="middle">0,4</text>
+<text x="663.2" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#526079" text-anchor="middle">0,6</text>
+<text x="807.6" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#526079" text-anchor="middle">0,8</text>
+<text x="879.8000000000001" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#526079" text-anchor="middle">0,9</text>
+<text x="952" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#526079" text-anchor="middle">1</text>
+<text x="591.0" y="584" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#526079" text-anchor="middle">p — добуток ймовірностей токенів відповіді</text>
+</svg>

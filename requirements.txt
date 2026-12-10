@@ -1,0 +1,7 @@
+ollama>=0.6.3
+httpx
+pandas>=2.1
+numpy
+matplotlib>=3.7
+ipykernel
+notebook
