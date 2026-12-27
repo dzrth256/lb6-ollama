@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/header.png" alt="Лабораторна робота №4" width="100%" />
+  <img src="assets/header.png" alt="Лабораторна робота №6" width="100%" />
 </p>
 
 <div align="center">
